@@ -26,10 +26,10 @@
 ### Sobre mim
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Mona+sans&weight=600&size=18&duration=3000&pause=1000&color=8135B4&background=F29FFF00&width=500&height=30&lines=Ol%C3%A1+visitante!+Me+chamo+jackson+%F0%9F%92%9C;Sou+desenvolvedor+FullStack;Me+arrisco+no+design+%F0%9F%8E%A8;Adoro+games+e+jogos+2D!+%E2%AD%90)](https://git.io/typing-svg)
 
-Sou `Analista de Suporte ao Cliente Júnior` e me aventuro como desenvolvedora `Fullstack`. 
+Sou `estudante de analista e desenvolvedor de sistema` e me aventuro como desenvolvedor `Fullstack`. 
 Apaixonado por tecnologia, design e ideias fora da caixa! Sou estudante na UNIESBAM. 
-Estar atuando junto ao cliente como suporte me proporciona uma visão das necessidades do usuário e regras de negócio, me ajudando à criar aplicações que realmente fazem sentido!
-Tenho experiência em **UX/UI** com `Figma`, conhecimentos em `HTML`, `CSS`, `JavaScript`, `Node.js`, `PosgreSQL`, `PrismaORM` e atualmente estou aprendendo `.NET` e `automações`! 
+posso atuando junto ao cliente como suporte me proporciona uma visão das necessidades do usuário e regras de negócio, me ajudando à criar aplicações que realmente fazem sentido!
+Tenho experiência basica em **python** , conhecimentos em `HTML`, `CSS`, `JavaScript`, `Node.js`, `PosgreSQL`, `PrismaORM` e atualmente estou aprendendo `.NET` e `automações`! 
 Sou muito curioso e estou constantemente atualizando meus conhecimentos e buscando novos desafios na área de tecnologia!
 
 </div>
@@ -45,11 +45,12 @@ Sou muito curioso e estou constantemente atualizando meus conhecimentos e buscan
   <img src="https://img.shields.io/badge/HTML5-66298f?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-66298f?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-66298f?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/python-66298f?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-66298f?style=for-the-badge&logo=Java&logoColor=white" />
   <img src="https://img.shields.io/badge/React-66298f?style=for-the-badge&logo=react&logoColor=white" />
   <img src="https://img.shields.io/badge/Vite-66298f?style=for-the-badge&logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-66298f?style=for-the-badge&logo=tailwind-css&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-66298f?style=for-the-badge&logo=mongodb&logoColor=white" />
-</br>
   <img src="https://img.shields.io/badge/Node.js-66298f?style=for-the-badge&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Express-66298f?style=for-the-badge&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/Prisma-66298f?style=for-the-badge&logo=prisma&logoColor=white" />
